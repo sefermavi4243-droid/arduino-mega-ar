@@ -34,3 +34,6 @@
 sysinfo.txt
 crashlytics-build.properties
 .vscode/
+# Android imzalama anahtarları asla depoya girmesin
+*.keystore
+*.jks
