@@ -13,3 +13,5 @@ Kurulum ve sahada deneme sırasında en sık karşılaşılan sorunlar ve çöz�
 | Git Bash'te `adb push ... /sdcard/...` yolu bozuluyor | MSYS yol dönüştürmesi | Komutun başına `MSYS_NO_PATHCONV=1` ekleyin. |
 | `-batchmode -quit` ile `.unitypackage` içe aktarma bitmiyor | `AssetDatabase.ImportPackage` eşzamansız çalışır | Paketi Editor açıkken içe aktarın ya da `.unitypackage` arşivini elle açıp dosyaları `Assets/` altına kopyalayın. |
 | Sahne bozuldu ya da nesneler kayboldu | Elle yapılan değişiklikler | **G6 › Sahneyi Kur** menüsüyle sahneyi sıfırdan kurun. |
+
+Sorun listede yoksa önce Unity Console'daki ilk hatayı, sonra telefonda `adb logcat -s Unity` çıktısını kontrol edin.
