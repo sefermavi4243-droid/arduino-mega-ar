@@ -11,4 +11,5 @@ Kurulum ve sahada deneme sırasında en sık karşılaşılan sorunlar ve çöz�
 | Ekranda "Premium Trial Feature" filigranı | Ücretsiz lisansla Model Target | Beklenen davranış. Dağıtım için ücretli lisans gerekir. |
 | Komut satırı derlemesi lisans hatası (198) veriyor | Unity Hub kapalı | Unity Hub'ı açık bırakıp `-batchmode` komutunu yeniden çalıştırın. |
 | Git Bash'te `adb push ... /sdcard/...` yolu bozuluyor | MSYS yol dönüştürmesi | Komutun başına `MSYS_NO_PATHCONV=1` ekleyin. |
+| `-batchmode -quit` ile `.unitypackage` içe aktarma bitmiyor | `AssetDatabase.ImportPackage` eşzamansız çalışır | Paketi Editor açıkken içe aktarın ya da `.unitypackage` arşivini elle açıp dosyaları `Assets/` altına kopyalayın. |
 | Sahne bozuldu ya da nesneler kayboldu | Elle yapılan değişiklikler | **G6 › Sahneyi Kur** menüsüyle sahneyi sıfırdan kurun. |
