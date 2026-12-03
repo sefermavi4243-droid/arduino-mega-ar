@@ -172,6 +172,7 @@ Docs/                          Uygulama föyü, istem günlüğü, ekran görün
 - Ücretsiz Vuforia lisansıyla Model Target, ekranda **"Premium Trial Feature App – Not for Distribution"** filigranı gösterir. Dağıtım için ücretli lisans gerekir.
 - Image Target fotoğrafı bizim kartımızdan çekildi. Farklı bir klon kartta baskılar ve bileşen yerleri değişebilir. Bu durumda kendi kartınızın fotoğrafını `Assets/StreamingAssets/Vuforia/arduino_ust.jpg` olarak koyun.
 - Parlak, simetrik ya da çok düz nesneler Model Target için zordur. Ayrıntı: föy, "Takibe uygun nesne seçimi".
+- Uygulama yalnızca ARM64 Android cihazlarda (Android 10+) çalışır. iOS derlemesi denenmedi.
 
 ## Ekip
 
