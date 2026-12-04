@@ -12,6 +12,7 @@ Kurulum ve sahada deneme sırasında en sık karşılaşılan sorunlar ve çöz�
 | Komut satırı derlemesi lisans hatası (198) veriyor | Unity Hub kapalı | Unity Hub'ı açık bırakıp `-batchmode` komutunu yeniden çalıştırın. |
 | `adb devices` telefonu listelemiyor | USB hata ayıklama kapalı ya da izin verilmemiş | Geliştirici seçeneklerinden **USB hata ayıklama**yı açın, telefondaki izin penceresini onaylayın, kabloyu veri kablosu olarak değiştirin. |
 | Git Bash'te `adb push ... /sdcard/...` yolu bozuluyor | MSYS yol dönüştürmesi | Komutun başına `MSYS_NO_PATHCONV=1` ekleyin. |
+| APK kurulumu `INSTALL_FAILED_NO_MATCHING_ABIS` ile duruyor | Telefon 32 bit (ARMv7) | Uygulama yalnızca ARM64 derlenir. ARM64 bir Android 10+ cihaz kullanın. |
 | `-batchmode -quit` ile `.unitypackage` içe aktarma bitmiyor | `AssetDatabase.ImportPackage` eşzamansız çalışır | Paketi Editor açıkken içe aktarın ya da `.unitypackage` arşivini elle açıp dosyaları `Assets/` altına kopyalayın. |
 | Sahne bozuldu ya da nesneler kayboldu | Elle yapılan değişiklikler | **G6 › Sahneyi Kur** menüsüyle sahneyi sıfırdan kurun. |
 
