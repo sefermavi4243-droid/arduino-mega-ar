@@ -166,6 +166,7 @@ Docs/                          Uygulama föyü, istem günlüğü, ekran görün
 - [İstem günlüğü](Docs/Istem_Gunlugu.md): kullanılan istemler, karşılaşılan hatalar ve düzeltmeleri
 - [Sorun giderme](Docs/Sorun_Giderme.md): sık karşılaşılan kurulum ve takip sorunları, çözümleri
 - [Sunum kontrol listesi](Docs/Sunum_Kontrol_Listesi.md): canlı gösterimden önce yapılacaklar ve yedek plan
+- [Demo videosu](Docs/demo.mp4): uygulamanın 30 saniyelik çevrimdışı kaydı
 
 ## Bilinen sınırlar
 
