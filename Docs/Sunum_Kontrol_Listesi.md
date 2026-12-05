@@ -34,3 +34,8 @@ Ders içi canlı gösterimden önce sırayla kontrol edin.
 - Kart tanınmıyorsa: kartı biraz uzaklaştırın, ışığı artırın. Ayrıntı: [Sorun giderme](Sorun_Giderme.md).
 - Telefon çalışmıyorsa: simülasyon derlemesini açın, `F` ile takibi kaybettirip geri getirin.
 - Hiçbiri olmuyorsa: `Docs/demo.mp4` videosunu oynatın.
+
+## Gösterimden sonra
+
+- [ ] Sorulan sorular ve karşılaşılan sorunlar not edildi.
+- [ ] Yeni bir sorun çıktıysa [Sorun giderme](Sorun_Giderme.md) tablosuna eklendi.
