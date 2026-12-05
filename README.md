@@ -174,6 +174,7 @@ Docs/                          Uygulama föyü, istem günlüğü, ekran görün
 - Image Target fotoğrafı bizim kartımızdan çekildi. Farklı bir klon kartta baskılar ve bileşen yerleri değişebilir. Bu durumda kendi kartınızın fotoğrafını `Assets/StreamingAssets/Vuforia/arduino_ust.jpg` olarak koyun.
 - Parlak, simetrik ya da çok düz nesneler Model Target için zordur. Ayrıntı: föy, "Takibe uygun nesne seçimi".
 - Uygulama yalnızca ARM64 Android cihazlarda (Android 10+) çalışır. iOS derlemesi denenmedi.
+- Hedef veritabanı uygulamanın içinde gelir; takip için internet bağlantısı gerekmez.
 
 ## Ekip
 
