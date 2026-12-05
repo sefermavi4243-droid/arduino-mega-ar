@@ -9,6 +9,7 @@ Ders içi canlı gösterimden önce sırayla kontrol edin.
 - [ ] Vuforia lisans anahtarı geçerli (Window › Vuforia Configuration).
 - [ ] Yedek olarak Windows simülasyon derlemesi dizüstünde hazır.
 - [ ] `Docs/demo.mp4` dizüstünde çevrimdışı açılabiliyor.
+- [ ] scrcpy dizüstünde kurulu ve telefonla bir kez denendi.
 
 ## Sınıfta, başlamadan önce
 
