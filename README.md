@@ -121,6 +121,27 @@ powershell -ExecutionPolicy Bypass -File Tools\ModelTargetUret.ps1
 
 Vuforia e-posta ve şifresi yalnızca bu pencerede sorulur, hiçbir dosyaya yazılmaz. Çıktı `ModelTarget/cikti/` klasörüne düşer.
 
+### Komut satırı araçları
+
+`Tools/` altındaki betikler Unity'yi açmadan derleme, kurulum ve hata ayıklama sağlar. Unity ve `adb` yolları otomatik bulunur.
+
+| Betik | İşlev |
+|---|---|
+| `OnKontrol.ps1` | Unity sürümü, Android modülü, Vuforia paketi, adb ve cihaz kontrolü |
+| `Derle.ps1 [-Hedef Android\|Windows] [-SahneyiKur]` | Batchmode derleme, günlük `Logs/` altına |
+| `ApkKur.ps1 [-Temiz]` | APK'yı cihaza kurar, izinleri verir, uygulamayı başlatır |
+| `Logcat.ps1 [-G6] [-Kaydet]` | Yalnızca uygulamanın günlüğü, renkli |
+| `EkranGoruntusu.ps1 [-Ad ad] [-Adet n]` | Telefondan `Docs/Ekranlar/` altına PNG |
+
+Tipik akış:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File Tools\OnKontrol.ps1
+powershell -ExecutionPolicy Bypass -File Tools\Derle.ps1
+powershell -ExecutionPolicy Bypass -File Tools\ApkKur.ps1
+powershell -ExecutionPolicy Bypass -File Tools\Logcat.ps1 -G6
+```
+
 ## Proje yapısı
 
 ```
@@ -155,6 +176,7 @@ Assets/G6/
     DevBuild.cs                Batchmode derleme (sahne + Windows oyuncusu)
   Shaders/                     Hologram (Fresnel + tarama), Glow
 Tools/ModelTargetUret.ps1      Model Target CLI ile veritabanı üretimi
+Tools/*.ps1                    Derleme, APK kurulumu, logcat, ekran görüntüsü, ortam kontrolü
 Docs/                          Uygulama föyü, istem günlüğü, ekran görüntüleri
 ```
 
