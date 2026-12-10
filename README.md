@@ -132,6 +132,9 @@ Vuforia e-posta ve şifresi yalnızca bu pencerede sorulur, hiçbir dosyaya yaz�
 | `ApkKur.ps1 [-Temiz]` | APK'yı cihaza kurar, izinleri verir, uygulamayı başlatır |
 | `Logcat.ps1 [-G6] [-Kaydet]` | Yalnızca uygulamanın günlüğü, renkli |
 | `EkranGoruntusu.ps1 [-Ad ad] [-Adet n]` | Telefondan `Docs/Ekranlar/` altına PNG |
+| `Paketle.ps1 [-Apk]` | Teslim için `git archive` zip'i, `Builds/Teslim/` altına |
+| `Temizle.ps1 [-Gun n] [-Derlemeler] [-Deneme]` | Eski günlükleri ve isteğe bağlı derlemeleri siler; `Library/` korunur |
+| `Yardim.ps1 [-Betik ad]` | Betikleri ve kullanım örneklerini listeler |
 
 Tipik akış:
 
