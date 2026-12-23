@@ -15,6 +15,7 @@ Kurulum ve sahada deneme sırasında en sık karşılaşılan sorunlar ve çöz�
 | Git Bash'te `adb push ... /sdcard/...` yolu bozuluyor | MSYS yol dönüştürmesi | Komutun başına `MSYS_NO_PATHCONV=1` ekleyin. |
 | APK kurulumu `INSTALL_FAILED_NO_MATCHING_ABIS` ile duruyor | Telefon 32 bit (ARMv7) | Uygulama yalnızca ARM64 derlenir. ARM64 bir Android 10+ cihaz kullanın. |
 | `-batchmode -quit` ile `.unitypackage` içe aktarma bitmiyor | `AssetDatabase.ImportPackage` eşzamansız çalışır | Paketi Editor açıkken içe aktarın ya da `.unitypackage` arşivini elle açıp dosyaları `Assets/` altına kopyalayın. |
+| `Tools\*.ps1` çalışmıyor, "running scripts is disabled" hatası | PowerShell yürütme ilkesi betikleri engelliyor | Betiği `powershell -ExecutionPolicy Bypass -File Tools\Betik.ps1` biçiminde çalıştırın. Sistem ayarını değiştirmek gerekmez. |
 | Sahne bozuldu ya da nesneler kayboldu | Elle yapılan değişiklikler | **G6 › Sahneyi Kur** menüsüyle sahneyi sıfırdan kurun. |
 
 Sorun listede yoksa önce Unity Console'daki ilk hatayı, sonra telefonda `adb logcat -s Unity` çıktısını kontrol edin.
