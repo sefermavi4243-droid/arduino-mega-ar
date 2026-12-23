@@ -2,6 +2,11 @@
 
 Projedeki commit geçmişinin tarihe göre özeti.
 
+## 2026-12-23
+
+- Docs: teslim paketinde eksik değişiklik sorunu eklendi
+- Docs: betik yürütme ilkesi hatası sorun gidermeye eklendi
+
 ## 2026-12-10
 
 - README: yeni betikler araç tablosuna eklendi
